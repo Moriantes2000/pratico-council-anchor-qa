@@ -1,0 +1,1 @@
+Synthetic fixture only. No business data. Not a production witness.
